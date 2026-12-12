@@ -1,0 +1,2 @@
+sample_id,timestamp,sensor,value,threshold,status
+SYNTH-ERR-01,2026-01-03T00:00:00Z,temperature,185,55,open
